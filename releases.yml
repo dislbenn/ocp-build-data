@@ -3,7 +3,7 @@ releases:
     assembly:
       type: custom
       basis:
-        assembly: 4.22.25
+        assembly: 4.22.24
         reference_releases!: {}
       group:
         advisories!: {}
@@ -11,7 +11,7 @@ releases:
         microshift_bootc_shipment!: {}
         release_jira: ART-27236
         release_date-: ""
-        upgrades: 4.22.25
+        upgrades: 4.22.24
       members:
         images:
           - distgit_key: aws-karpenter-provider-aws
