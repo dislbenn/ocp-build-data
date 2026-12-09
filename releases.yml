@@ -20,6 +20,8 @@ releases:
               base_image_release:
                 force: false
                 enabled: false
+              is:
+                nvr: aws-karpenter-provider-aws-container-v4.22.0-202612090537.p3.g195d617.assembly.art27236.el9
               content:
                 source:
                   git:
